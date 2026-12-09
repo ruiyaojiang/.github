@@ -1,6 +1,6 @@
 ## Ruiyao Jiang
 
-M.Sc. student in Robotics, Cognition, Intelligence at TUM (B.Sc. Mathematics, École Polytechnique; B.Sc. Computer Science, RWTH Aachen).
+M.Sc. student in Robotics, Cognition, Intelligence at TUM (B.Sc. Mathematics, École polytechnique; B.Sc. Computer Science, RWTH Aachen).
 I train agents that learn from experience (reinforcement learning and distillation for LLM agents and manipulation policies) and connect them to real systems: a Franka arm, a simulation stack, a production RAG service.
 
 - Website: https://ruiyaojiang.github.io
